@@ -1,0 +1,22 @@
+# Release assets belong in GitHub Releases, not the Git history.
+*.apk
+*.aab
+*.exe
+*.msi
+*.zip
+*.7z
+*.jks
+*.keystore
+*.p12
+*.pem
+*.key
+.env
+.env.*
+local.properties
+key.properties
+node_modules/
+dist/
+build/
+android/
+src/
+release-assets/
